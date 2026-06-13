@@ -19,7 +19,7 @@
 const tejesh = {
   tagline:    "I build production software — not just projects.",
   degree:     ["B.E. CSE @ CIT (2024–2028)", "B.Sc. Data Science @ IIT Madras"],
-  roles:      ["SDE Intern", "Jr. Researcher @ Space Generation Advisory Council"],
+  roles:      ["Research Intern @IITM"],
   focus:      ["Full-Stack Engineering", "Cloud Infrastructure", "AI-Integrated Apps"],
   location:   "Chennai, India 🇮🇳",
   leetcode:   { rating: 1912, rank: "Knight", problems: "650+", percentile: "Top 4.13%" },
@@ -32,7 +32,6 @@ const tejesh = {
 - 🔐 Built a **Production Admin Panel** — RBAC, live dashboards, automated PDF pipelines & financial reconciliation
 - 🤖 Built **RFP-GPT** — agentic LLM pipeline for autonomous proposal generation using LangChain + OpenAI
 - 🦀 Engineering a **GPU-accelerated physics engine** in Rust + C++ with wgpu/Vulkan at IIT Madras
-- 🛰️ Jr. Researcher @ **Space Generation Advisory Council** — cosmological phenomena research
 
 ---
 
