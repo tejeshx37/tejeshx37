@@ -1,12 +1,12 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Tejesh+M+%F0%9F%91%8B;Full-Stack+%26+Cloud+Engineer;Rust+%7C+React+%7C+GCP+%7C+Firebase;Building+scalable+systems+from+scratch)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=6E40C9&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Tejesh+M+%F0%9F%91%8B;Pre-final+Year+SDE+%7C+LeetCode+Knight;React+%7C+Node.js+%7C+Firebase+%7C+GCP;Building+production+software%2C+not+just+projects)](https://git.io/typing-svg)
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tejesh-portfolio-alpha.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mtejesh)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight_·_Top_4%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/tejeshx37)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tejeshx37)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight_·_1912_·_Top_4.13%25-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/tejeshx37)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tejeshsms@gmail.com)
 
 </div>
@@ -17,21 +17,22 @@
 
 ```typescript
 const tejesh = {
-  role:       "Software Engineer · Cloud & Full-Stack",
-  degree:     ["B.E. CS (AI/ML Minor) @ CIT", "B.Sc. Data Science @ IIT Madras"],
-  class_of:   2028,
-  focus:      ["Cloud Infrastructure", "Full-Stack Development", "AI-Integrated Apps"],
+  tagline:    "I build production software — not just projects.",
+  degree:     ["B.E. CSE @ CIT (2024–2028)", "B.Sc. Data Science @ IIT Madras"],
+  roles:      ["SDE Intern", "Jr. Researcher @ Space Generation Advisory Council"],
+  focus:      ["Full-Stack Engineering", "Cloud Infrastructure", "AI-Integrated Apps"],
   location:   "Chennai, India 🇮🇳",
-  leetcode:   "Knight — Top 4% globally 🏆",
-  currently:  ["GCP · Firebase · Rust · React"],
+  leetcode:   { rating: 1912, rank: "Knight", problems: "650+", percentile: "Top 4.13%" },
+  seeking:    "Summer 2027 Internship — SDE / Cloud roles",
 }
 ```
 
-- ☁️ Shipped production apps on **GCP** — Cloud Run, Firestore, BigQuery, Cloud Functions
-- ⚡ Built **CIT Takshashila 2026** — event platform handling **1,500+ concurrent users** on Firebase + GCP
-- 🤖 Developed **RFP-GPT** — LLM agent pipeline with LangChain + OpenAI for automated proposal generation
-- 🦀 Built a **GPU-accelerated simulation engine** in Rust + C++ using wgpu/Vulkan
-- 🏆 **LeetCode Knight** — consistently top 4% globally in competitive programming
+- ☁️ Shipped **CIT Takshashila 2026** — full-stack event platform, **1,500+ users**, real-time ops, automated payments & Redis rate limiting
+- 🌐 Deployed **Magnus 2K26** ([magnuscit.in](https://magnuscit.in)) — national symposium platform, full lifecycle deployment, cross-browser/device
+- 🔐 Built a **Production Admin Panel** — RBAC, live dashboards, automated PDF pipelines & financial reconciliation
+- 🤖 Built **RFP-GPT** — agentic LLM pipeline for autonomous proposal generation using LangChain + OpenAI
+- 🦀 Engineering a **GPU-accelerated physics engine** in Rust + C++ with wgpu/Vulkan at IIT Madras
+- 🛰️ Jr. Researcher @ **Space Generation Advisory Council** — cosmological phenomena research
 
 ---
 
@@ -47,8 +48,8 @@ const tejesh = {
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
@@ -57,6 +58,8 @@ const tejesh = {
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
 
 **Cloud & DevOps**
 
@@ -73,6 +76,7 @@ const tejesh = {
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude_API-CC785C?style=flat-square&logo=anthropic&logoColor=white)
+![WebGPU](https://img.shields.io/badge/WebGPU-005A9C?style=flat-square&logo=webgpu&logoColor=white)
 
 ---
 
@@ -80,11 +84,11 @@ const tejesh = {
 
 | Project | Description | Stack | Scale |
 |--------|-------------|-------|-------|
-| [**CIT Takshashila 2026**](https://github.com/tejeshx37/cit-takshashila) | Production event platform with real-time registration, BigQuery analytics & admin dashboard | `React` `Firebase` `GCP` `BigQuery` | 1,500+ users |
-| [**RFP-GPT**](https://github.com/tejeshx37/RFP_GPT_The_Autonomous_Proposal_Engine) | Agentic LLM pipeline for autonomous proposal generation with multi-step reasoning | `Python` `LangChain` `OpenAI` `FastAPI` | — |
+| [**CIT Takshashila 2026**](https://github.com/tejeshx37/cit-takshashila) | Full-stack event platform — real-time ops, automated payments, Redis rate limiting, BigQuery analytics | `React` `Firebase` `GCP` `Redis` `BigQuery` | 1,500+ users |
+| [**Magnus 2K26**](https://magnuscit.in) | National AI/ML symposium — cross-browser/device UI, full lifecycle deployment | `React` `Vite` `Tailwind` | National scale |
+| [**RFP-GPT**](https://github.com/tejeshx37/RFP_GPT_The_Autonomous_Proposal_Engine) | Agentic LLM pipeline for autonomous proposal generation with multi-step reasoning & retrieval | `Python` `LangChain` `OpenAI` `FastAPI` | — |
+| [**Production Admin Panel**](https://github.com/tejeshx37) | RBAC system, live dashboards, automated PDF pipelines, financial reconciliation | `React` `Node.js` `Firebase` | Production |
 | [**TalentStage**](https://github.com/tejeshx37) | AI-powered freelancer marketplace — solo build at DevFusion Hackathon 2.0 | `React` `Node.js` `GCP` `Claude API` | Hackathon |
-| [**Magnus 2K26**](https://magnuscit.in) | National AI/ML symposium site with live event management | `React` `Vite` `Tailwind` | National |
-| [**DPM Simulator**](https://github.com/tejeshx37/DPM----Simulator) | GPU-accelerated physics engine with real-time 3D particle rendering | `Rust` `C++` `wgpu` `Vulkan` | — |
 
 ---
 
